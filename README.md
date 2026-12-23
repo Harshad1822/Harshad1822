@@ -1,6 +1,6 @@
 <div align="center">
 
-![Harshad Pawar](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Harshad%20Pawar&fontSize=55&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student&descAlignY=60)
+![Harshad Pawar](<img src="./header.svg" alt="Harshad Pawar, AI and Data Science Student" width="100%">)
 
 [![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science+Student;LLMs+%26+Prompt+Engineering;Data+Analytics+%7C+Python+%7C+C%2B%2B;Always+Learning%2C+Always+Building)](https://github.com/Harshad1822)
 
@@ -110,6 +110,6 @@ Linked lists, sorting, trees, graphs and hash tables in C++; analysis and visual
 
 ![Profile views](https://komarev.com/ghpvc/?username=Harshad1822&color=blue&style=flat-square&label=Profile+views)
 
-![](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
+![](<img src="./footer.svg" alt="" width="100%">)
 
 </div>
