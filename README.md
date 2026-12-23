@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.svg" alt="Harshad Pawar (@Harshad1822)" width="100%">
+<[img src="./header.svg" alt="Harshad Pawar (@Harshad1822)" width="100%"](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Vivek%20Jadhav&fontSize=55&fontAlignY=38&desc=@vivekjadhav7480&descAlignY=60)>
 
 [![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science+Student;LLMs+%26+Prompt+Engineering;Data+Analytics+%7C+Python+%7C+C%2B%2B;Always+Learning%2C+Always+Building)](https://github.com/Harshad1822)
 
